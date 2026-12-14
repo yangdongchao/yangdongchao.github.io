@@ -14,7 +14,7 @@
     "paper": "https://arxiv.org/abs/2406.10056"
   },
   "uniaudio2": {
-    "date": "2026 · preprint",
+    "date": "NeurIPS 2026",
     "group": "UniAudio series",
     "intro": "UniAudio 2.0 studies how a shared audio language model can understand, generate, and adapt to new tasks. ReasoningCodec separates text-aligned reasoning tokens from acoustic reconstruction tokens. The model assigns different roles to its lower, middle, and upper layers: audio understanding, cross-modal language modeling, and audio generation. Auditory sentences organize related audio and text segments into task-rich training sequences; evaluation covers seen, few-shot, and zero-shot tasks.",
     "meaning": "This advances the thesis’s central question: how should representation and modeling be designed together so that a model can both interpret and produce audio?",
