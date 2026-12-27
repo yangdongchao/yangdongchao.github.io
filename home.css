@@ -1,0 +1,67 @@
+.home-page {
+  --ink:#202321;
+  --ink-2:#383e3b;
+  --muted:#606a65;
+  --accent:#106a60;
+  --accent-hover:#08473e;
+  --accent-soft:#edf6f3;
+  --line:#dfe5e2;
+  --rail:180px;
+  --gutter:clamp(32px,5vw,68px);
+  color:var(--ink-2);
+  font-size:16px;
+  line-height:1.72;
+}
+.home-page :is(.container,.nav-wrap){width:min(980px,90%)}
+.nav-wrap{height:68px}
+.wordmark{font-size:16px}
+nav a:hover{color:var(--accent)}
+.intro,.home-section:not(#background){
+  display:grid;
+  grid-template-columns:var(--rail) minmax(0,1fr);
+  gap:var(--gutter);
+  align-items:start;
+}
+.intro{padding:56px 0 46px;border-bottom:1px solid var(--line)}
+.intro img{width:100%;height:auto;border-radius:6px;border:1px solid var(--line);margin-top:5px}
+#name,.sec-head h2,.cv-col h3{font-family:Georgia,'Times New Roman',serif;font-weight:normal;line-height:1.2;color:var(--ink);letter-spacing:-.025em}
+#name{font-size:38px;margin-bottom:16px}
+#name span{font:normal 19px 'Songti SC',serif;color:var(--muted);margin-left:10px;letter-spacing:.09em;white-space:nowrap}
+.intro p+p,.trajectory p+p{margin-top:14px}
+.contacts{display:flex;gap:8px 24px;flex-wrap:wrap;margin-top:18px;font-size:14px;font-weight:500}
+.home-section{padding:39px 0}
+.sec-head{display:block;margin:0}
+.sec-head h2,.cv-col h3{font-size:26px}
+.sec-more{display:inline-block;margin-top:9px;color:var(--accent)}
+.trajectory strong{color:var(--ink);font-weight:600}
+.paper-list{gap:22px}
+.paper-item{grid-template-columns:44px 1fr;gap:12px}
+.paper-title,.writing-link{font-size:17px}
+.paper-desc,.writing-sub,.news-list li{font-size:14.5px}
+.paper-links,details{font-size:13.5px}
+details{margin-top:6px}
+summary{cursor:pointer;color:var(--accent);width:fit-content}
+details img,details audio{display:block;margin-top:12px;width:min(100%,540px)}
+@media(max-width:900px){
+  .home-page{--rail:154px}
+  nav{gap:14px}
+  .sec-head h2{font-size:23px}
+}
+@media(max-width:720px){
+  .home-page{font-size:15px}
+  .nav-wrap{height:56px}
+  nav{top:56px}
+  .intro{display:block;padding:32px 0}
+  .intro img{float:right;width:76px;margin:0 0 12px 10px}
+  #name{font-size:clamp(23px,6.6vw,32px);min-height:80px;margin-bottom:14px;padding-top:6px}
+  #name span{display:block;margin:6px 0 0;font-size:16px}
+  .contacts{gap:8px 16px;font-size:13px}
+  .home-section:not(#background){grid-template-columns:1fr;gap:20px}
+  .home-section{padding:28px 0}
+  .sec-head{display:flex;flex-wrap:wrap;gap:6px 12px}
+  .sec-more{margin:0}
+  .paper-item{gap:6px}
+}
+.trajectory h3{font:600 17px/1.45 var(--sans);letter-spacing:-.015em;color:var(--ink);margin:0 0 9px}
+.trajectory p+h3{margin-top:30px}
+.trajectory .related{font-size:14px;color:var(--muted)}

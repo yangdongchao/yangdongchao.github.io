@@ -10,6 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css?v=202627">
   <script src="app.js?v=202614" defer></script>
+  <link rel="stylesheet" href="home.css?v=3">
 </head>
 <body class="home-page">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -20,9 +21,9 @@
     <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav">Menu</button>
     <nav id="main-nav" aria-label="Main navigation">
       <a href="#research">Research</a>
+      <a href="#papers">Selected papers</a>
       <a href="#writing">Writing</a>
-      <a href="#papers">Papers</a>
-      <a href="research.html">PhD Story</a>
+      <a href="research.html">PhD story</a>
       <a href="publications.html">Publications</a>
       <a href="/blog/">Blog</a>
     </nav>
@@ -31,108 +32,38 @@
 
 <main id="main" class="home-main container">
 
-  <!-- 1. HERO -->
-  <section class="home-section hero-section" aria-labelledby="name">
-    <div class="hero-grid">
-      <div>
-        <h1 id="name" class="hero-name">Dongchao Yang <span lang="zh">杨东超</span></h1>
-        <p class="hero-tagline">Building native omni-modal intelligence — and the real-time interaction connecting it to humans and the physical world.</p>
-        <p class="hero-bio">PhD student at <a href="https://www.cuhk.edu.hk/">The Chinese University of Hong Kong</a>, advised by Prof. Helen Meng (M.S., Peking University). My work started with unified audio foundation models — spanning tokenization, understanding, and generation — and now extends to cross-modal reasoning and embodied systems across audio, vision, and language.</p>
-        <div class="hero-links">
-          <a href="https://scholar.google.com/citations?user=WNiojyAAAAAJ">Google Scholar</a>
-          <a href="https://github.com/yangdongchao">GitHub</a>
-          <a href="https://x.com/dcyang98">X (@dcyang98)</a>
-          <a href="mailto:dcyang@se.cuhk.edu.hk">Email</a>
-        </div>
-      </div>
-      <figure class="hero-photo">
-        <img src="img/dongchao.jpg" width="118" height="128" alt="Portrait of Dongchao Yang">
-      </figure>
-    </div>
-  </section>
-
-  <!-- 2. RESEARCH FOCUS -->
-  <section id="research" class="home-section" aria-labelledby="research-title">
-    <div class="sec-head">
-      <h2 id="research-title">Research</h2>
-      <a class="sec-more" href="research.html">Full PhD story →</a>
-    </div>
-    <ul class="focus-list">
-      <li>
-        <span class="focus-label">Representation</span>
-        <div>
-          Compact, text-aligned audio tokenizers designed for language models.
-          <span class="focus-refs">(<a href="https://arxiv.org/abs/2305.02765">HiFi-Codec</a>, <a href="https://arxiv.org/abs/2406.10056">LLM-Codec</a>, <a href="https://arxiv.org/abs/2504.10344">ALMTokenizer</a>, <a href="https://arxiv.org/abs/2602.04683">ReasoningCodec</a>)</span>
-        </div>
-      </li>
-      <li>
-        <span class="focus-label">Unified Models</span>
-        <div>
-          Scalable backbones unifying audio understanding, generation, and music modeling.
-          <span class="focus-refs">(<a href="https://arxiv.org/abs/2207.09983">DiffSound</a>, <a href="https://arxiv.org/abs/2301.13662">InstructTTS</a>, <a href="https://arxiv.org/abs/2310.00704">UniAudio 1.0</a> → <a href="https://arxiv.org/abs/2602.04683">2.0</a>, <a href="https://arxiv.org/abs/2601.10547">HeartMuLa</a>)</span>
-        </div>
-      </li>
-      <li>
-        <span class="focus-label">Fast Decoding</span>
-        <div>
-          Bounded scalar latent spaces and flow matching for fast, high-fidelity synthesis.
-          <span class="focus-refs">(<a href="https://arxiv.org/abs/2406.02328">SimpleSpeech</a>, <a href="https://arxiv.org/abs/2408.13893">SimpleSpeech 2</a>)</span>
-        </div>
-      </li>
-      <li>
-        <span class="focus-label">Omni &amp; Physical AI</span>
-        <div>
-          Native multimodal reasoning and real-time interaction across audio, vision, and language.
-          <span class="focus-refs">(<a href="https://arxiv.org/abs/2511.00279">LongCat-Flash-Omni</a>, <a href="https://arxiv.org/abs/2512.03783">Omni-AutoThink</a>, ongoing full-duplex &amp; embodied work)</span>
-        </div>
-      </li>
-    </ul>
-
-    <div id="heartmula" class="sample-bar">
-      <div class="sample-player" data-player>
-        <button type="button" class="inst-play" aria-label="Play HeartMuLa generated song"><span>▶</span></button>
-        <span><strong>HeartMuLa</strong> sample — open music foundation model combining all three audio layers</span>
-        <span class="audio-time">0:00</span>
-        <audio preload="metadata" src="media/heartmula.mp3"></audio>
-        <span class="audio-error" hidden>Unavailable</span>
-      </div>
-      <div class="sample-links">
-        <a href="https://heartmula.github.io/">Demos</a>
-        <a href="https://arxiv.org/abs/2601.10547">Paper</a>
-        <a href="https://github.com/HeartMuLa/heartlib">Code</a>
+  <section class="intro" aria-labelledby="name">
+    <img src="img/dongchao.jpg" width="174" height="180" alt="Dongchao Yang">
+    <div>
+      <h1 id="name">Dongchao Yang <span lang="zh">杨东超</span></h1>
+      <p>I’m a PhD student at <a href="https://www.cuhk.edu.hk/">The Chinese University of Hong Kong</a>, advised by Prof. Helen Meng. I received my master’s degree from Peking University.</p>
+      <p>My research focuses on <strong>building general-purpose, natively multimodal foundation models</strong>. During my PhD, I developed a unified approach to audio intelligence, spanning representation learning, scalable modeling, and high-fidelity generation. My long-term ambition is to build intelligent systems that can perceive, reason, and act in the physical world, expanding the boundaries of human capabilities.</p>
+      <div class="contacts">
+        <a href="mailto:dcyang@se.cuhk.edu.hk">Email</a>
+        <a href="https://scholar.google.com/citations?user=WNiojyAAAAAJ">Google Scholar</a>
+        <a href="https://github.com/yangdongchao">GitHub</a>
+        <a href="https://x.com/dcyang98">X (@dcyang98)</a>
       </div>
     </div>
   </section>
-
-  <!-- 3. WRITING -->
-  <section id="writing" class="home-section" aria-labelledby="writing-title">
-    <div class="sec-head">
-      <h2 id="writing-title">Writing</h2>
-      <a class="sec-more" href="/blog/">All posts →</a>
+  <section class="home-section" id="research" aria-labelledby="research-title">
+    <div class="sec-head"><h2 id="research-title">Research</h2><a class="sec-more" href="research.html">My PhD story →</a></div>
+    <div class="trajectory">
+      <h3>Unified Audio Foundation Models</h3>
+      <p>With <a href="https://arxiv.org/abs/2310.00704">UniAudio</a>, we brought 11 audio generation tasks into one language model. My PhD research took this further: I designed audio tokenizers, a shared autoregressive backbone, and waveform decoders to let one model both understand and generate speech, music, and environmental sounds. In <a href="https://arxiv.org/abs/2602.04683">UniAudio 2.0</a>, we showed that the model could adapt to tasks such as voice conversion from just one or two examples, without fine-tuning.</p>
+      <h3 id="omni">Native Omni-modal Intelligence</h3>
+      <p>My ambition is to build <strong>the next generation of general-purpose, natively multimodal foundation models</strong> that unify perception, reasoning, and generation across language, vision, and audio. I believe such intelligence will profoundly transform human society, accelerating scientific discovery and expanding the boundaries of human creativity.</p>
+      <p class="related">Related work &nbsp; <a href="https://arxiv.org/abs/2511.00279">LongCat-Flash-Omni</a> · <a href="https://arxiv.org/abs/2512.03783">Omni-AutoThink</a></p>
+      <h3 id="physical-ai">Real-Time Interaction &amp; Physical AI</h3>
+      <p>I’m now exploring how a system can keep listening and observing while it speaks, so it can respond to interruptions and changes in its surroundings. <a href="/blog/2026/12/25/physical-full-duplex-en/">Read the essay →</a></p>
     </div>
-    <ul class="writing-items">
-      <li>
-        <time>Dec 2026</time>
-        <div>
-          <a class="writing-link" href="/blog/2026/12/25/physical-full-duplex-en/">From Screens to the Physical World: Native Omni Models and Real-Time Full-Duplex</a>
-          <span class="writing-sub">Next-generation native omni foundation models, embodied full-duplex, and Physical AI (<a href="/blog/2026/12/25/physical-full-duplex-en/">EN</a> / <a href="/blog/2026/12/25/physical-full-duplex/">中文</a>)</span>
-        </div>
-      </li>
-      <li>
-        <time>Jun 2026</time>
-        <div>
-          <a class="writing-link" href="/blog/2026/06/09/audio-latent-space-en/">Audio Generative Modeling in Latent Space</a>
-          <span class="writing-sub">Discrete codec + LM vs. continuous diffusion / flow matching, and the theory underneath (<a href="/blog/2026/06/09/audio-latent-space-en/">EN</a> / <a href="/blog/2026/06/09/audio-latent-space/">中文</a>)</span>
-        </div>
-      </li>
-    </ul>
   </section>
 
-  <!-- 4. SELECTED PAPERS -->
+  <!-- SELECTED PAPERS -->
   <section id="papers" class="home-section" aria-labelledby="papers-title">
     <div class="sec-head">
-      <h2 id="papers-title">Selected Papers</h2>
-      <a class="sec-more" href="publications.html">All 23 publications →</a>
+      <h2 id="papers-title">Selected papers</h2>
+      <a class="sec-more" href="publications.html">All publications →</a>
     </div>
     <ul class="paper-list">
       <li class="paper-item">
@@ -163,6 +94,7 @@
             <a href="https://github.com/HeartMuLa/heartlib">Code</a>
             <a href="https://heartmula.github.io/">Demo</a>
           </div>
+          <details id="heartmula"><summary>Listen to a generated song</summary><audio aria-label="HeartMuLa generated song" controls preload="none" src="media/heartmula.mp3"></audio></details>
         </div>
       </li>
       <li class="paper-item">
@@ -204,6 +136,7 @@
           <div class="paper-links">
             <a href="https://arxiv.org/abs/2504.10344">Paper</a>
           </div>
+          <details><summary>Model diagram</summary><a href="img/almtokenizer.png"><img loading="lazy" alt="ALMTokenizer architecture" src="img/almtokenizer.png"></a></details>
         </div>
       </li>
       <li class="paper-item">
@@ -221,6 +154,7 @@
             <a href="https://github.com/yangdongchao/SimpleSpeech">Code</a>
             <a href="https://dongchaoyang.top/SimpleSpeech2_demo/">Demo</a>
           </div>
+          <details><summary>Model diagram</summary><a href="img/simplespeech.png"><img loading="lazy" alt="SimpleSpeech 1 architecture" src="img/simplespeech.png"></a></details>
         </div>
       </li>
       <li class="paper-item">
@@ -236,6 +170,7 @@
             <a href="https://arxiv.org/abs/2406.10056">1.5</a>
             <a href="https://github.com/yangdongchao/UniAudio">Code</a>
           </div>
+          <details><summary>Model diagram</summary><a href="img/uniaudio.png"><img loading="lazy" alt="UniAudio 1.0 architecture" src="img/uniaudio.png"></a></details>
         </div>
       </li>
       <li class="paper-item">
@@ -252,12 +187,37 @@
             <a href="https://github.com/yangdongchao/Text-to-sound-Synthesis">Code</a>
             <a href="https://dongchaoyang.top/text-to-sound-synthesis-demo/">Demo</a>
           </div>
+          <details><summary>Model diagram</summary><a href="img/diffsound.png"><img loading="lazy" alt="DiffSound architecture" src="img/diffsound.png"></a></details>
         </div>
       </li>
     </ul>
   </section>
 
   <!-- 5. NEWS -->
+  <!-- WRITING -->
+  <section id="writing" class="home-section" aria-labelledby="writing-title">
+    <div class="sec-head">
+      <h2 id="writing-title">Writing</h2>
+      <a class="sec-more" href="/blog/">All posts →</a>
+    </div>
+    <ul class="writing-items">
+      <li>
+        <time>Dec 2026</time>
+        <div>
+          <a class="writing-link" href="/blog/2026/12/25/physical-full-duplex-en/">From Screens to the Physical World: Native Omni Models and Real-Time Full-Duplex</a>
+          <span class="writing-sub">Next-generation native omni foundation models, embodied full-duplex, and Physical AI (<a href="/blog/2026/12/25/physical-full-duplex-en/">EN</a> / <a href="/blog/2026/12/25/physical-full-duplex/">中文</a>)</span>
+        </div>
+      </li>
+      <li>
+        <time>Jun 2026</time>
+        <div>
+          <a class="writing-link" href="/blog/2026/06/09/audio-latent-space-en/">Audio Generative Modeling in Latent Space</a>
+          <span class="writing-sub">Discrete codec + LM vs. continuous diffusion / flow matching, and the theory underneath (<a href="/blog/2026/06/09/audio-latent-space-en/">EN</a> / <a href="/blog/2026/06/09/audio-latent-space/">中文</a>)</span>
+        </div>
+      </li>
+    </ul>
+  </section>
+
   <section id="news" class="home-section" aria-labelledby="news-title">
     <div class="sec-head">
       <h2 id="news-title">News</h2>
