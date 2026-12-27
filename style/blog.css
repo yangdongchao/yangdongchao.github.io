@@ -320,4 +320,210 @@
 .post-content blockquote { margin: 2em 0; }
 .post-content h2 { margin-top: 2.8em; }
 .post-content h3 { margin-top: 2.1em; }
-.post-content hr { margin: 2.6em 0; border: 0; border-top: 1px solid #eaecef; }
+.post-content hr { margin: 2.6em 0; border: 0; border-top: 1px solid #e4dfd4; }
+
+/* ===== Swiss Editorial Harmony with Homepage (Warm Ivory × Obsidian × Terracotta) ===== */
+body {
+  background: #f6f4ee !important;
+  color: #121211 !important;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+}
+
+.navbar {
+  background: rgba(246, 244, 238, 0.92) !important;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #e4dfd4 !important;
+  box-shadow: none !important;
+}
+
+.navbar.scrolled {
+  background: rgba(246, 244, 238, 0.96) !important;
+  box-shadow: 0 1px 0 #e4dfd4 !important;
+}
+
+.nav-brand {
+  color: #121211 !important;
+  font-family: 'Newsreader', Georgia, serif !important;
+  font-weight: 500 !important;
+  font-size: 1.18rem !important;
+  letter-spacing: -0.01em;
+}
+
+.nav-links a {
+  color: #54524c !important;
+  font-weight: 500 !important;
+  font-size: 0.92rem !important;
+}
+
+.nav-links a:hover {
+  color: #c8552d !important;
+  background: transparent !important;
+}
+
+.section-card {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+  padding: 1.5em 0 !important;
+}
+
+.section-card h2 {
+  font-family: 'Newsreader', Georgia, serif !important;
+  font-weight: 500 !important;
+  font-size: 2rem !important;
+  color: #121211 !important;
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 0 0.3em !important;
+}
+
+.section-card h2::before { display: none !important; }
+
+.blog-intro {
+  color: #54524c;
+  font-size: 0.98em;
+  margin: 0 0 2em;
+}
+
+.blog-list-item {
+  margin-bottom: 0;
+  border-top: 1px solid #e4dfd4;
+}
+
+.blog-list-item:last-child {
+  border-bottom: 1px solid #e4dfd4;
+}
+
+.blog-list-link {
+  background: transparent !important;
+  border-left: none !important;
+  border-radius: 0 !important;
+  padding: 1.35em 0.4em !important;
+}
+
+.blog-list-link:hover {
+  background: rgba(235, 231, 221, 0.55) !important;
+}
+
+.blog-list-date {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 0.78em;
+  color: #6b6860;
+  min-width: 7.2em;
+}
+
+.blog-list-title {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 1.32em;
+  font-weight: 500;
+  color: #121211;
+  letter-spacing: -0.01em;
+}
+
+.blog-list-link:hover .blog-list-title {
+  color: #c8552d;
+}
+
+.blog-list-desc {
+  color: #54524c;
+  font-size: 0.93em;
+}
+
+.post-tag {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 0.72em;
+  color: #6b6860;
+  background: #ebe7dd;
+  border: 1px solid #dfd9cc;
+  border-radius: 4px;
+  padding: 0.15em 0.55em;
+}
+
+.post-header {
+  border-bottom: 1px solid #e4dfd4;
+}
+
+.post-title {
+  font-family: 'Newsreader', Georgia, serif;
+  font-weight: 500;
+  font-size: 2.15em;
+  color: #121211;
+  letter-spacing: -0.015em;
+  line-height: 1.22;
+}
+
+.post-date {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 0.84em;
+  color: #6b6860;
+}
+
+.post-content {
+  color: #242320;
+}
+
+.post-content h2 {
+  font-family: 'Newsreader', Georgia, serif;
+  font-weight: 500;
+  font-size: 1.55em;
+  color: #121211;
+  border-bottom: 1px solid #e4dfd4;
+  letter-spacing: -0.01em;
+}
+
+.post-content h3 {
+  font-family: 'Newsreader', Georgia, serif;
+  font-weight: 500;
+  font-size: 1.25em;
+  color: #121211;
+}
+
+.post-content p {
+  color: #242320;
+}
+
+.post-content a {
+  color: #c8552d;
+  text-decoration-color: rgba(200, 85, 45, 0.35);
+}
+
+.post-content a:hover {
+  color: #9e3d1c;
+  text-decoration-color: #9e3d1c;
+}
+
+.post-content blockquote {
+  border-left: 3px solid #c8552d;
+  color: #54524c;
+}
+
+.post-content code {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  background: #ebe7dd;
+  color: #121211;
+}
+
+.post-content pre {
+  background: #121211;
+}
+
+.post-content th {
+  background: #ebe7dd;
+  border-bottom-color: #d6cfc0;
+}
+
+.post-content td {
+  border-bottom-color: #e4dfd4;
+}
+
+.post-footer {
+  border-top: 1px solid #e4dfd4;
+}
+
+.back-link {
+  color: #c8552d;
+}
+
+.back-link:hover {
+  color: #9e3d1c;
+}

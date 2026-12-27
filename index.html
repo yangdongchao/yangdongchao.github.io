@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=202625">
+  <link rel="stylesheet" href="style.css?v=202626">
   <script src="app.js?v=202614" defer></script>
 </head>
 <body class="home-page">
@@ -38,10 +38,11 @@
           <p class="mono-kicker">CUHK PHD · OMNI-MODAL INTELLIGENCE &amp; INTERACTION</p>
           <h1 id="name">Dongchao Yang <span lang="zh">杨东超</span></h1>
           <p class="hero-statement">Building <em>native omni-modal intelligence</em> — and the <em>real-time interaction</em> connecting it to humans and the physical world.</p>
-          <p class="hero-bio">PhD student at <a href="https://www.cuhk.edu.hk/">The Chinese University of Hong Kong</a>, advised by Prof. Helen Meng (M.S., Peking University). My work started with unified audio foundation models — spanning tokenization, understanding, and generation. Building on that foundation, I am now expanding toward native omni-modal intelligence across audio, vision, and language, alongside real-time and embodied interaction.</p>
+          <p class="hero-bio">PhD student at <a href="https://www.cuhk.edu.hk/">The Chinese University of Hong Kong</a>, advised by Prof. Helen Meng (M.S., Peking University). My work started with unified audio foundation models — spanning tokenization, understanding, and generation — and now extends to cross-modal reasoning and embodied systems across audio, vision, and language.</p>
           <div class="hero-links">
             <a href="https://scholar.google.com/citations?user=WNiojyAAAAAJ">Google Scholar ↗</a>
             <a href="https://github.com/yangdongchao">GitHub ↗</a>
+            <a href="https://x.com/dcyang98">X (@dcyang98) ↗</a>
             <a href="mailto:dcyang@se.cuhk.edu.hk">dcyang@se.cuhk.edu.hk ↗</a>
           </div>
         </div>
@@ -53,8 +54,9 @@
       <div class="news-strip" aria-label="Recent news">
         <span class="mono-kicker">RECENTLY</span>
         <ul>
+          <li><time>12/2026</time><span>New essay: <a href="/blog/2026/12/25/physical-full-duplex-en/">From Screens to the Physical World</a> — native omni models &amp; real-time full-duplex (EN / 中文).</span></li>
+          <li><time>09/2026</time><span><a href="https://dongchaoyang.top/UniAudio2Demo/">UniAudio 2.0</a> accepted to <strong>NeurIPS 2026</strong>.</span></li>
           <li><time>04/2026</time><span><strong>UniSRM</strong> accepted to ACL 2026 Main (Best Paper Nominee).</span></li>
-          <li><time>02/2026</time><span><a href="https://dongchaoyang.top/UniAudio2Demo/">UniAudio 2.0</a> — unified audio understanding &amp; generation (accepted to <strong>NeurIPS 2026</strong>).</span></li>
           <li><time>01/2026</time><span>Released <a href="https://heartmula.github.io/">HeartMuLa</a> — open music foundation models; <strong>DualSpeechLM</strong> accepted to AAAI 2026.</span></li>
         </ul>
       </div>
@@ -165,6 +167,14 @@
         <a class="editorial-link" href="publications.html">All 23 publications ↗</a>
       </div>
 
+      <div class="writing-bar">
+        <span class="mono-kicker">WRITING</span>
+        <div class="writing-list">
+          <a href="/blog/2026/12/25/physical-full-duplex-en/"><strong>From Screens to the Physical World</strong> — native omni models and real-time full-duplex (Dec 2026, EN / 中文) ↗</a>
+          <a href="/blog/2026/06/09/audio-latent-space-en/"><strong>Audio Generative Modeling in Latent Space</strong> — discrete tokens vs. continuous latents (June 2026, EN / 中文) ↗</a>
+        </div>
+      </div>
+
       <div class="swiss-table">
         <div class="st-row">
           <time>2026</time>
@@ -179,16 +189,16 @@
           <div class="st-links"><a href="https://arxiv.org/abs/2601.10547">Paper</a><a href="https://github.com/HeartMuLa/heartlib">Code</a><a href="https://heartmula.github.io/">Demo</a></div>
         </div>
         <div class="st-row">
-          <time>2026</time>
-          <div class="st-title"><strong>UniSRM</strong> <span class="st-award">ACL 2026 · Best Paper Nominee</span></div>
-          <p>Unified reasoning-based speech reward model for interpretable, fine-grained speech assessment.</p>
-          <div class="st-links"><a href="https://arxiv.org/abs/2605.23261">Paper</a></div>
-        </div>
-        <div class="st-row">
           <time>2025</time>
           <div class="st-title"><strong>Omni-AutoThink</strong> <span>Preprint</span></div>
           <p>Adaptive SFT and GRPO train an omni-modal model to decide when reasoning is worth the effort across text, audio, and vision.</p>
           <div class="st-links"><a href="https://arxiv.org/abs/2512.03783">Paper</a><a href="https://github.com/yangdongchao/Omni-AutoThink">Code</a></div>
+        </div>
+        <div class="st-row">
+          <time>2026</time>
+          <div class="st-title"><strong>UniSRM</strong> <span class="st-award">ACL 2026 · Best Paper Nominee</span></div>
+          <p>Unified reasoning-based speech reward model for interpretable, fine-grained speech assessment.</p>
+          <div class="st-links"><a href="https://arxiv.org/abs/2605.23261">Paper</a></div>
         </div>
         <div class="st-row">
           <time>2025</time>
@@ -231,14 +241,6 @@
           <div class="st-title"><strong>HiFi-Codec &amp; AcademiCodec</strong> <span>Preprint &amp; Open Toolkit</span></div>
           <p>Group-residual vector quantization for 4-codebook high-fidelity coding, released with an open codec training toolkit.</p>
           <div class="st-links"><a href="https://arxiv.org/abs/2305.02765">Paper</a><a href="https://github.com/yangdongchao/AcademiCodec">Code</a></div>
-        </div>
-      </div>
-
-      <div class="writing-bar">
-        <span class="mono-kicker">WRITING</span>
-        <div class="writing-list">
-          <a href="/blog/2026/12/25/physical-full-duplex-en/"><strong>From Screens to the Physical World</strong> — native omni models and real-time full-duplex (Dec 2026, EN / 中文) ↗</a>
-          <a href="/blog/2026/06/09/audio-latent-space-en/"><strong>Audio Generative Modeling in Latent Space</strong> — discrete tokens vs. continuous latents (June 2026, EN / 中文) ↗</a>
         </div>
       </div>
     </div>

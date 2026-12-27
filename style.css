@@ -511,9 +511,10 @@ nav a[aria-current="page"] {
 .st-links a:hover { border-bottom-color: var(--accent); }
 
 .writing-bar {
-  margin-top: 26px;
-  padding-top: 20px;
+  margin: 0 0 26px;
+  padding: 18px 0;
   border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
   display: grid;
   grid-template-columns: 100px 1fr;
   gap: 20px;
