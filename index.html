@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Dongchao Yang — Building native omni-modal intelligence across audio, vision, and language, and the real-time interaction connecting it to humans and the physical world.">
+  <meta name="description" content="Dongchao Yang — PhD student at CUHK working on unified audio foundation models, native omni-modal intelligence, and real-time physical interaction.">
   <title>Dongchao Yang</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=202626">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=202627">
   <script src="app.js?v=202614" defer></script>
 </head>
 <body class="home-page">
@@ -19,265 +19,281 @@
     <a class="wordmark" href="index.html">Dongchao Yang</a>
     <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav">Menu</button>
     <nav id="main-nav" aria-label="Main navigation">
-      <a href="#framework">Framework</a>
-      <a href="#selected">Selected Work</a>
+      <a href="#research">Research</a>
+      <a href="#writing">Writing</a>
+      <a href="#papers">Papers</a>
       <a href="research.html">PhD Story</a>
       <a href="publications.html">Publications</a>
-      <a href="/blog/">Blog ↗</a>
+      <a href="/blog/">Blog</a>
     </nav>
   </div>
 </header>
 
-<main id="main">
+<main id="main" class="home-main container">
 
-  <!-- 1. COMPACT EDITORIAL HERO + NEWS -->
-  <section class="band band-ivory hero-band" aria-labelledby="name">
-    <div class="container">
-      <div class="hero-compact">
-        <div class="hero-main">
-          <p class="mono-kicker">CUHK PHD · OMNI-MODAL INTELLIGENCE &amp; INTERACTION</p>
-          <h1 id="name">Dongchao Yang <span lang="zh">杨东超</span></h1>
-          <p class="hero-statement">Building <em>native omni-modal intelligence</em> — and the <em>real-time interaction</em> connecting it to humans and the physical world.</p>
-          <p class="hero-bio">PhD student at <a href="https://www.cuhk.edu.hk/">The Chinese University of Hong Kong</a>, advised by Prof. Helen Meng (M.S., Peking University). My work started with unified audio foundation models — spanning tokenization, understanding, and generation — and now extends to cross-modal reasoning and embodied systems across audio, vision, and language.</p>
-          <div class="hero-links">
-            <a href="https://scholar.google.com/citations?user=WNiojyAAAAAJ">Google Scholar ↗</a>
-            <a href="https://github.com/yangdongchao">GitHub ↗</a>
-            <a href="https://x.com/dcyang98">X (@dcyang98) ↗</a>
-            <a href="mailto:dcyang@se.cuhk.edu.hk">dcyang@se.cuhk.edu.hk ↗</a>
-          </div>
+  <!-- 1. HERO -->
+  <section class="home-section hero-section" aria-labelledby="name">
+    <div class="hero-grid">
+      <div>
+        <h1 id="name" class="hero-name">Dongchao Yang <span lang="zh">杨东超</span></h1>
+        <p class="hero-tagline">Building native omni-modal intelligence — and the real-time interaction connecting it to humans and the physical world.</p>
+        <p class="hero-bio">PhD student at <a href="https://www.cuhk.edu.hk/">The Chinese University of Hong Kong</a>, advised by Prof. Helen Meng (M.S., Peking University). My work started with unified audio foundation models — spanning tokenization, understanding, and generation — and now extends to cross-modal reasoning and embodied systems across audio, vision, and language.</p>
+        <div class="hero-links">
+          <a href="https://scholar.google.com/citations?user=WNiojyAAAAAJ">Google Scholar</a>
+          <a href="https://github.com/yangdongchao">GitHub</a>
+          <a href="https://x.com/dcyang98">X (@dcyang98)</a>
+          <a href="mailto:dcyang@se.cuhk.edu.hk">Email</a>
         </div>
-        <figure class="editorial-portrait">
-          <img src="img/dongchao.jpg" width="144" height="156" alt="Portrait of Dongchao Yang">
-        </figure>
       </div>
+      <figure class="hero-photo">
+        <img src="img/dongchao.jpg" width="118" height="128" alt="Portrait of Dongchao Yang">
+      </figure>
+    </div>
+  </section>
 
-      <div class="news-strip" aria-label="Recent news">
-        <span class="mono-kicker">RECENTLY</span>
-        <ul>
-          <li><time>12/2026</time><span>New essay: <a href="/blog/2026/12/25/physical-full-duplex-en/">From Screens to the Physical World</a> — native omni models &amp; real-time full-duplex (EN / 中文).</span></li>
-          <li><time>09/2026</time><span><a href="https://dongchaoyang.top/UniAudio2Demo/">UniAudio 2.0</a> accepted to <strong>NeurIPS 2026</strong>.</span></li>
-          <li><time>04/2026</time><span><strong>UniSRM</strong> accepted to ACL 2026 Main (Best Paper Nominee).</span></li>
-          <li><time>01/2026</time><span>Released <a href="https://heartmula.github.io/">HeartMuLa</a> — open music foundation models; <strong>DualSpeechLM</strong> accepted to AAAI 2026.</span></li>
-        </ul>
+  <!-- 2. RESEARCH FOCUS -->
+  <section id="research" class="home-section" aria-labelledby="research-title">
+    <div class="sec-head">
+      <h2 id="research-title">Research</h2>
+      <a class="sec-more" href="research.html">Full PhD story →</a>
+    </div>
+    <ul class="focus-list">
+      <li>
+        <span class="focus-label">Representation</span>
+        <div>
+          Compact, text-aligned audio tokenizers designed for language models.
+          <span class="focus-refs">(<a href="https://arxiv.org/abs/2305.02765">HiFi-Codec</a>, <a href="https://arxiv.org/abs/2406.10056">LLM-Codec</a>, <a href="https://arxiv.org/abs/2504.10344">ALMTokenizer</a>, <a href="https://arxiv.org/abs/2602.04683">ReasoningCodec</a>)</span>
+        </div>
+      </li>
+      <li>
+        <span class="focus-label">Unified Models</span>
+        <div>
+          Scalable backbones unifying audio understanding, generation, and music modeling.
+          <span class="focus-refs">(<a href="https://arxiv.org/abs/2207.09983">DiffSound</a>, <a href="https://arxiv.org/abs/2301.13662">InstructTTS</a>, <a href="https://arxiv.org/abs/2310.00704">UniAudio 1.0</a> → <a href="https://arxiv.org/abs/2602.04683">2.0</a>, <a href="https://arxiv.org/abs/2601.10547">HeartMuLa</a>)</span>
+        </div>
+      </li>
+      <li>
+        <span class="focus-label">Fast Decoding</span>
+        <div>
+          Bounded scalar latent spaces and flow matching for fast, high-fidelity synthesis.
+          <span class="focus-refs">(<a href="https://arxiv.org/abs/2406.02328">SimpleSpeech</a>, <a href="https://arxiv.org/abs/2408.13893">SimpleSpeech 2</a>)</span>
+        </div>
+      </li>
+      <li>
+        <span class="focus-label">Omni &amp; Physical AI</span>
+        <div>
+          Native multimodal reasoning and real-time interaction across audio, vision, and language.
+          <span class="focus-refs">(<a href="https://arxiv.org/abs/2511.00279">LongCat-Flash-Omni</a>, <a href="https://arxiv.org/abs/2512.03783">Omni-AutoThink</a>, ongoing full-duplex &amp; embodied work)</span>
+        </div>
+      </li>
+    </ul>
+
+    <div id="heartmula" class="sample-bar">
+      <div class="sample-player" data-player>
+        <button type="button" class="inst-play" aria-label="Play HeartMuLa generated song"><span>▶</span></button>
+        <span><strong>HeartMuLa</strong> sample — open music foundation model combining all three audio layers</span>
+        <span class="audio-time">0:00</span>
+        <audio preload="metadata" src="media/heartmula.mp3"></audio>
+        <span class="audio-error" hidden>Unavailable</span>
+      </div>
+      <div class="sample-links">
+        <a href="https://heartmula.github.io/">Demos</a>
+        <a href="https://arxiv.org/abs/2601.10547">Paper</a>
+        <a href="https://github.com/HeartMuLa/heartlib">Code</a>
       </div>
     </div>
   </section>
 
-  <!-- 2. DEEP OBSIDIAN CENTERPIECE: THE UNIFIED RESEARCH FRAMEWORK -->
-  <section id="framework" class="band band-ink" aria-labelledby="framework-title">
-    <div class="container">
-      <div class="band-head">
-        <div>
-          <p class="mono-kicker kicker-accent">RESEARCH FRAMEWORK</p>
-          <h2 id="framework-title">Three coupled layers, converging into open systems and live interaction.</h2>
-        </div>
-        <a class="dark-link" href="research.html">Read full PhD story →</a>
-      </div>
-
-      <div class="swiss-framework">
-        <div class="fw-cell">
-          <div class="fw-head">
-            <span class="fw-num">01</span>
-            <span class="fw-role">REPRESENT</span>
-          </div>
-          <h3>Audio as a modelable language</h3>
-          <p>Compress raw waveforms into compact, semantic-rich, and factorized tokens that language models can easily learn and reason over.</p>
-          <div class="fw-links">
-            <a href="https://arxiv.org/abs/2305.02765">HiFi-Codec</a> ·
-            <a href="https://arxiv.org/abs/2406.10056">LLM-Codec</a> ·
-            <a href="https://arxiv.org/abs/2504.10344">ALMTokenizer</a> ·
-            <a href="https://arxiv.org/abs/2602.04683">ReasoningCodec</a>
-          </div>
-        </div>
-
-        <div class="fw-cell">
-          <div class="fw-head">
-            <span class="fw-num">02</span>
-            <span class="fw-role">UNIFY</span>
-          </div>
-          <h3>One backbone across tasks</h3>
-          <p>Move from isolated speech, sound, and music systems to one scalable architecture for understanding, generation, and in-context adaptation.</p>
-          <div class="fw-links">
-            <a href="https://arxiv.org/abs/2207.09983">DiffSound</a> ·
-            <a href="https://arxiv.org/abs/2301.13662">InstructTTS</a> ·
-            <a href="https://arxiv.org/abs/2310.00704">UniAudio 1.0</a> →
-            <a href="https://arxiv.org/abs/2602.04683">2.0</a>
-          </div>
-        </div>
-
-        <div class="fw-cell">
-          <div class="fw-head">
-            <span class="fw-num">03</span>
-            <span class="fw-role">RECONSTRUCT</span>
-          </div>
-          <h3>Fast, high-fidelity scalar decoding</h3>
-          <p>Pair compact tokens with bounded scalar latent spaces and flow matching to render crisp, expressive waveforms simply and fast.</p>
-          <div class="fw-links">
-            <a href="https://arxiv.org/abs/2406.02328">SimpleSpeech</a> (SQ-Codec) ·
-            <a href="https://arxiv.org/abs/2408.13893">SimpleSpeech 2</a> (Flow + Time-MoE)
-          </div>
-        </div>
-      </div>
-
-      <div class="swiss-convergence">
-        <div id="heartmula" class="conv-cell">
-          <div class="conv-kicker">CONVERGENCE · OPEN SYSTEM</div>
-          <h3>HeartMuLa — Music Foundation Models</h3>
-          <p>All three pillars operating inside one open song-generation system: <strong>ALMTokenizer</strong> (HeartCodec) + <strong>UniAudio</strong> (Global–Local LM) + <strong>SQ-Codec</strong> (flow decoding).</p>
-          <div class="conv-bottom">
-            <div class="inline-player" data-player>
-              <button type="button" class="inst-play inst-play-sm" aria-label="Play HeartMuLa generated song"><span>▶</span></button>
-              <span class="inline-player-label">Listen sample</span>
-              <span class="audio-time inst-time">0:00</span>
-              <audio preload="metadata" src="media/heartmula.mp3"></audio>
-              <p class="audio-error" hidden>Unavailable</p>
-            </div>
-            <div class="conv-links">
-              <a href="https://heartmula.github.io/">Demos ↗</a>
-              <a href="https://arxiv.org/abs/2601.10547">Paper ↗</a>
-              <a href="https://github.com/HeartMuLa/heartlib">Code ↗</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="conv-cell">
-          <div class="conv-kicker">NEXT FRONTIER · OMNI-MODAL INTELLIGENCE &amp; PHYSICAL AI</div>
-          <h3>Omni-Modal Models &amp; Physical Interaction</h3>
-          <p>Advancing unified intelligence across audio, vision, and language alongside the real-time interface to people and the physical world — spanning audiovisual streaming (<strong>LongCat-Flash-Omni</strong>), adaptive multimodal reasoning (<strong>Omni-AutoThink</strong>), and ongoing <strong>native omni &amp; physical full-duplex research</strong>.</p>
-          <div class="conv-bottom">
-            <div class="conv-links">
-              <a href="https://arxiv.org/abs/2512.03783">Omni-AutoThink ↗</a>
-              <a href="https://github.com/yangdongchao/Omni-AutoThink">Code ↗</a>
-              <a href="https://arxiv.org/abs/2511.00279">LongCat-Omni ↗</a>
-            </div>
-          </div>
-        </div>
-      </div>
+  <!-- 3. WRITING -->
+  <section id="writing" class="home-section" aria-labelledby="writing-title">
+    <div class="sec-head">
+      <h2 id="writing-title">Writing</h2>
+      <a class="sec-more" href="/blog/">All posts →</a>
     </div>
+    <ul class="writing-items">
+      <li>
+        <time>Dec 2026</time>
+        <div>
+          <a class="writing-link" href="/blog/2026/12/25/physical-full-duplex-en/">From Screens to the Physical World: Native Omni Models and Real-Time Full-Duplex</a>
+          <span class="writing-sub">Next-generation native omni foundation models, embodied full-duplex, and Physical AI (<a href="/blog/2026/12/25/physical-full-duplex-en/">EN</a> / <a href="/blog/2026/12/25/physical-full-duplex/">中文</a>)</span>
+        </div>
+      </li>
+      <li>
+        <time>Jun 2026</time>
+        <div>
+          <a class="writing-link" href="/blog/2026/06/09/audio-latent-space-en/">Audio Generative Modeling in Latent Space</a>
+          <span class="writing-sub">Discrete codec + LM vs. continuous diffusion / flow matching, and the theory underneath (<a href="/blog/2026/06/09/audio-latent-space-en/">EN</a> / <a href="/blog/2026/06/09/audio-latent-space/">中文</a>)</span>
+        </div>
+      </li>
+    </ul>
   </section>
 
-  <!-- 3. SELECTED WORK LEDGER (CLEAN, SINGLE-PASS, ZERO DUPLICATION) -->
-  <section id="selected" class="band band-ivory" aria-labelledby="selected-title">
-    <div class="container">
-      <div class="band-head">
-        <div>
-          <p class="mono-kicker">SELECTED WORK</p>
-          <h2 id="selected-title">Key papers across the stack.</h2>
-        </div>
-        <a class="editorial-link" href="publications.html">All 23 publications ↗</a>
-      </div>
-
-      <div class="writing-bar">
-        <span class="mono-kicker">WRITING</span>
-        <div class="writing-list">
-          <a href="/blog/2026/12/25/physical-full-duplex-en/"><strong>From Screens to the Physical World</strong> — native omni models and real-time full-duplex (Dec 2026, EN / 中文) ↗</a>
-          <a href="/blog/2026/06/09/audio-latent-space-en/"><strong>Audio Generative Modeling in Latent Space</strong> — discrete tokens vs. continuous latents (June 2026, EN / 中文) ↗</a>
-        </div>
-      </div>
-
-      <div class="swiss-table">
-        <div class="st-row">
-          <time>2026</time>
-          <div class="st-title"><strong>UniAudio 2.0</strong> <span>NeurIPS 2026</span></div>
-          <p>Unified audio understanding, generation, and few-shot adaptation with ReasoningCodec and layer specialization.</p>
-          <div class="st-links"><a href="https://arxiv.org/abs/2602.04683">Paper</a><a href="https://github.com/yangdongchao/UniAudio2">Code</a><a href="https://dongchaoyang.top/UniAudio2Demo/">Demo</a></div>
-        </div>
-        <div class="st-row">
-          <time>2026</time>
-          <div class="st-title"><strong>HeartMuLa</strong> <span>Open Music System</span></div>
-          <p>Open-source family of music foundation models uniting ALMTokenizer, Global–Local modeling, and SQ-Codec decoding.</p>
-          <div class="st-links"><a href="https://arxiv.org/abs/2601.10547">Paper</a><a href="https://github.com/HeartMuLa/heartlib">Code</a><a href="https://heartmula.github.io/">Demo</a></div>
-        </div>
-        <div class="st-row">
-          <time>2025</time>
-          <div class="st-title"><strong>Omni-AutoThink</strong> <span>Preprint</span></div>
-          <p>Adaptive SFT and GRPO train an omni-modal model to decide when reasoning is worth the effort across text, audio, and vision.</p>
-          <div class="st-links"><a href="https://arxiv.org/abs/2512.03783">Paper</a><a href="https://github.com/yangdongchao/Omni-AutoThink">Code</a></div>
-        </div>
-        <div class="st-row">
-          <time>2026</time>
-          <div class="st-title"><strong>UniSRM</strong> <span class="st-award">ACL 2026 · Best Paper Nominee</span></div>
-          <p>Unified reasoning-based speech reward model for interpretable, fine-grained speech assessment.</p>
-          <div class="st-links"><a href="https://arxiv.org/abs/2605.23261">Paper</a></div>
-        </div>
-        <div class="st-row">
-          <time>2025</time>
-          <div class="st-title"><strong>ALMTokenizer</strong> <span>ICML 2025</span></div>
-          <p>Learnable query-based temporal compression with semantic priors; forms the token interface of HeartCodec.</p>
-          <div class="st-links"><a href="https://arxiv.org/abs/2504.10344">Paper</a></div>
-        </div>
-        <div class="st-row">
-          <time>2025</time>
-          <div class="st-title"><strong>SimpleSpeech 2</strong> <span>IEEE TASLP 2025</span></div>
-          <p>Flow matching and Time-MoE in SQ-Codec scalar latent space — accelerating TTS from RTF 1.60 to 0.25.</p>
-          <div class="st-links"><a href="https://arxiv.org/abs/2408.13893">Paper</a><a href="https://github.com/yangdongchao/SimpleSpeech">Code</a><a href="https://dongchaoyang.top/SimpleSpeech2_demo/">Demo</a></div>
-        </div>
-        <div class="st-row">
-          <time>2024</time>
-          <div class="st-title"><strong>UniAudio 1.0 &amp; 1.5</strong> <span>ICML &amp; NeurIPS 2024</span></div>
-          <p>Global–Local Transformer for 11 audio tasks (cited by Fish Speech, Moshi &amp; Magenta RT) and LLM-Codec for few-shot audio learning.</p>
-          <div class="st-links"><a href="https://arxiv.org/abs/2310.00704">1.0</a><a href="https://arxiv.org/abs/2406.10056">1.5</a><a href="https://github.com/yangdongchao/UniAudio">Code</a></div>
-        </div>
-        <div class="st-row">
-          <time>2024</time>
-          <div class="st-title"><strong>SimpleSpeech</strong> <span class="st-award">Interspeech 2024 · Best Student Paper</span></div>
-          <p>SQ-Codec bounded scalar latents and Transformer diffusion for simple non-autoregressive TTS without phoneme alignment.</p>
-          <div class="st-links"><a href="https://arxiv.org/abs/2406.02328">Paper</a><a href="https://github.com/yangdongchao/SimpleSpeech">Code</a></div>
-        </div>
-        <div class="st-row">
-          <time>2024</time>
-          <div class="st-title"><strong>InstructTTS</strong> <span>IEEE TASLP · Released Jan ’23</span></div>
-          <p>Early free-form natural-language style control for expressive speech synthesis via aligned style embeddings.</p>
-          <div class="st-links"><a href="https://arxiv.org/abs/2301.13662">Paper</a><a href="https://dongchaoyang.top/InstructTTS/">Demo</a></div>
-        </div>
-        <div class="st-row">
-          <time>2023</time>
-          <div class="st-title"><strong>DiffSound</strong> <span class="st-award">IEEE SPS Young Author Best Paper</span></div>
-          <p>Discrete diffusion over VQ-VAE tokens for text-to-audio generation — 5× faster than autoregressive decoding.</p>
-          <div class="st-links"><a href="https://arxiv.org/abs/2207.09983">Paper</a><a href="https://github.com/yangdongchao/Text-to-sound-Synthesis">Code</a><a href="https://dongchaoyang.top/text-to-sound-synthesis-demo/">Demo</a></div>
-        </div>
-        <div class="st-row">
-          <time>2023</time>
-          <div class="st-title"><strong>HiFi-Codec &amp; AcademiCodec</strong> <span>Preprint &amp; Open Toolkit</span></div>
-          <p>Group-residual vector quantization for 4-codebook high-fidelity coding, released with an open codec training toolkit.</p>
-          <div class="st-links"><a href="https://arxiv.org/abs/2305.02765">Paper</a><a href="https://github.com/yangdongchao/AcademiCodec">Code</a></div>
-        </div>
-      </div>
+  <!-- 4. SELECTED PAPERS -->
+  <section id="papers" class="home-section" aria-labelledby="papers-title">
+    <div class="sec-head">
+      <h2 id="papers-title">Selected Papers</h2>
+      <a class="sec-more" href="publications.html">All 23 publications →</a>
     </div>
+    <ul class="paper-list">
+      <li class="paper-item">
+        <span class="paper-year">2026</span>
+        <div>
+          <div class="paper-head">
+            <span class="paper-title">UniAudio 2.0</span>
+            <span class="paper-venue">NeurIPS 2026</span>
+          </div>
+          <p class="paper-desc">Unified audio understanding, generation, and few-shot adaptation with ReasoningCodec and layer specialization.</p>
+          <div class="paper-links">
+            <a href="https://arxiv.org/abs/2602.04683">Paper</a>
+            <a href="https://github.com/yangdongchao/UniAudio2">Code</a>
+            <a href="https://dongchaoyang.top/UniAudio2Demo/">Demo</a>
+          </div>
+        </div>
+      </li>
+      <li class="paper-item">
+        <span class="paper-year">2026</span>
+        <div>
+          <div class="paper-head">
+            <span class="paper-title">HeartMuLa</span>
+            <span class="paper-venue">Open Music Foundation Models</span>
+          </div>
+          <p class="paper-desc">Open-source music generation family uniting ALMTokenizer (HeartCodec), Global–Local modeling, and SQ-Codec flow decoding.</p>
+          <div class="paper-links">
+            <a href="https://arxiv.org/abs/2601.10547">Paper</a>
+            <a href="https://github.com/HeartMuLa/heartlib">Code</a>
+            <a href="https://heartmula.github.io/">Demo</a>
+          </div>
+        </div>
+      </li>
+      <li class="paper-item">
+        <span class="paper-year">2025</span>
+        <div>
+          <div class="paper-head">
+            <span class="paper-title">Omni-AutoThink</span>
+            <span class="paper-venue">Preprint</span>
+          </div>
+          <p class="paper-desc">Adaptive SFT and GRPO train an omni-modal model to decide when reasoning is worth the compute across text, audio, and vision.</p>
+          <div class="paper-links">
+            <a href="https://arxiv.org/abs/2512.03783">Paper</a>
+            <a href="https://github.com/yangdongchao/Omni-AutoThink">Code</a>
+          </div>
+        </div>
+      </li>
+      <li class="paper-item">
+        <span class="paper-year">2026</span>
+        <div>
+          <div class="paper-head">
+            <span class="paper-title">UniSRM</span>
+            <span class="paper-venue">ACL 2026 Main</span>
+            <span class="paper-award">Best Paper Nominee</span>
+          </div>
+          <p class="paper-desc">Unified reasoning-based speech reward model for interpretable, fine-grained speech evaluation.</p>
+          <div class="paper-links">
+            <a href="https://arxiv.org/abs/2605.23261">Paper</a>
+          </div>
+        </div>
+      </li>
+      <li class="paper-item">
+        <span class="paper-year">2025</span>
+        <div>
+          <div class="paper-head">
+            <span class="paper-title">ALMTokenizer</span>
+            <span class="paper-venue">ICML 2025</span>
+          </div>
+          <p class="paper-desc">Low-bitrate, semantic-rich audio tokenizer with learnable query compression; forms the token interface of HeartCodec.</p>
+          <div class="paper-links">
+            <a href="https://arxiv.org/abs/2504.10344">Paper</a>
+          </div>
+        </div>
+      </li>
+      <li class="paper-item">
+        <span class="paper-year">2024</span>
+        <div>
+          <div class="paper-head">
+            <span class="paper-title">SimpleSpeech 1 &amp; 2</span>
+            <span class="paper-venue">Interspeech 2024 · IEEE TASLP 2025</span>
+            <span class="paper-award">Best Student Paper</span>
+          </div>
+          <p class="paper-desc">SQ-Codec bounded scalar latents with Transformer diffusion and Flow Matching + Time-MoE (RTF 1.60 → 0.25) without phoneme alignment.</p>
+          <div class="paper-links">
+            <a href="https://arxiv.org/abs/2406.02328">1.0</a>
+            <a href="https://arxiv.org/abs/2408.13893">2.0</a>
+            <a href="https://github.com/yangdongchao/SimpleSpeech">Code</a>
+            <a href="https://dongchaoyang.top/SimpleSpeech2_demo/">Demo</a>
+          </div>
+        </div>
+      </li>
+      <li class="paper-item">
+        <span class="paper-year">2024</span>
+        <div>
+          <div class="paper-head">
+            <span class="paper-title">UniAudio 1.0 &amp; 1.5</span>
+            <span class="paper-venue">ICML &amp; NeurIPS 2024</span>
+          </div>
+          <p class="paper-desc">Global–Local Transformer across 11 audio tasks (cited by Fish Speech, Moshi &amp; Magenta RT) and LLM-Codec for few-shot audio learning.</p>
+          <div class="paper-links">
+            <a href="https://arxiv.org/abs/2310.00704">1.0</a>
+            <a href="https://arxiv.org/abs/2406.10056">1.5</a>
+            <a href="https://github.com/yangdongchao/UniAudio">Code</a>
+          </div>
+        </div>
+      </li>
+      <li class="paper-item">
+        <span class="paper-year">2023</span>
+        <div>
+          <div class="paper-head">
+            <span class="paper-title">DiffSound</span>
+            <span class="paper-venue">IEEE/ACM TASLP</span>
+            <span class="paper-award">IEEE SPS Young Author Best Paper</span>
+          </div>
+          <p class="paper-desc">Discrete diffusion over VQ-VAE tokens for text-to-audio generation — 5× faster than autoregressive decoding.</p>
+          <div class="paper-links">
+            <a href="https://arxiv.org/abs/2207.09983">Paper</a>
+            <a href="https://github.com/yangdongchao/Text-to-sound-Synthesis">Code</a>
+            <a href="https://dongchaoyang.top/text-to-sound-synthesis-demo/">Demo</a>
+          </div>
+        </div>
+      </li>
+    </ul>
   </section>
 
-  <!-- 4. COMPACT BACKGROUND, HONORS & SERVICE (WARM OAT) -->
-  <section id="background" class="band band-oat" aria-label="Background and honors">
-    <div class="container">
-      <div class="cv-grid">
-        <div>
-          <p class="mono-kicker">EDUCATION &amp; INTERNSHIPS</p>
-          <dl class="cv-ledger">
-            <div><dt>2023 — now</dt><dd><strong>The Chinese University of Hong Kong</strong><span>PhD, SEEM · Advised by Prof. Helen Meng</span></dd></div>
-            <div><dt>2020 — 2023</dt><dd><strong>Peking University</strong><span>M.S. · Outstanding Graduate</span></dd></div>
-            <div><dt>2016 — 2020</dt><dd><strong>Shanghai University</strong><span>B.Eng.</span></dd></div>
-            <div><dt>Jul–Dec 2023</dt><dd><strong>Microsoft Research Asia</strong><span>Research Intern · Speech Group (Xu Tan)</span></dd></div>
-            <div><dt>2021 — 2023</dt><dd><strong>Tencent AI Lab</strong><span>Research Intern · Speech Group</span></dd></div>
-          </dl>
-        </div>
+  <!-- 5. NEWS -->
+  <section id="news" class="home-section" aria-labelledby="news-title">
+    <div class="sec-head">
+      <h2 id="news-title">News</h2>
+    </div>
+    <ul class="news-list">
+      <li><time>12/2026</time><span>Published <a href="/blog/2026/12/25/physical-full-duplex-en/">From Screens to the Physical World</a> on native omni models and real-time full-duplex.</span></li>
+      <li><time>09/2026</time><span><a href="https://dongchaoyang.top/UniAudio2Demo/">UniAudio 2.0</a> accepted to <strong>NeurIPS 2026</strong>.</span></li>
+      <li><time>04/2026</time><span><strong>UniSRM</strong> accepted to ACL 2026 Main (Best Paper Nominee).</span></li>
+      <li><time>01/2026</time><span>Released <a href="https://heartmula.github.io/">HeartMuLa</a>; <strong>DualSpeechLM</strong> accepted to AAAI 2026.</span></li>
+    </ul>
+  </section>
 
-        <div>
-          <p class="mono-kicker">HONORS &amp; AWARDS</p>
-          <dl class="cv-ledger">
-            <div><dt>2026</dt><dd><strong>ACL Best Paper Nominee</strong><span>UniSRM · Main Conference</span></dd></div>
-            <div><dt>2025</dt><dd><strong>ICLR Notable &amp; NeurIPS Top Reviewer</strong><span>Peer review recognition</span></dd></div>
-            <div><dt>2024</dt><dd><strong>IEEE SPS Young Author Best Paper</strong><span>DiffSound · IEEE/ACM TASLP</span></dd></div>
-            <div><dt>2024</dt><dd><strong>ISCA Best Student Paper Award</strong><span>SimpleSpeech · Interspeech</span></dd></div>
-            <div><dt>2021</dt><dd><strong>DCASE Challenge Task 5 · 1st Place</strong><span>Few-shot bioacoustic detection</span></dd></div>
-          </dl>
-        </div>
+  <!-- 6. BACKGROUND & HONORS -->
+  <section id="background" class="home-section" aria-label="Background and honors">
+    <div class="cv-two-col">
+      <div class="cv-col">
+        <h3>Education &amp; Internships</h3>
+        <dl class="cv-ledger">
+          <div><dt>2023–now</dt><dd><strong>The Chinese University of Hong Kong</strong><span>PhD, SEEM · Advised by Prof. Helen Meng</span></dd></div>
+          <div><dt>2020–2023</dt><dd><strong>Peking University</strong><span>M.S. · Outstanding Graduate</span></dd></div>
+          <div><dt>2016–2020</dt><dd><strong>Shanghai University</strong><span>B.Eng.</span></dd></div>
+          <div><dt>2023</dt><dd><strong>Microsoft Research Asia</strong><span>Research Intern · Speech Group (Xu Tan)</span></dd></div>
+          <div><dt>2021–2023</dt><dd><strong>Tencent AI Lab</strong><span>Research Intern · Speech Group</span></dd></div>
+        </dl>
+      </div>
 
-        <div>
-          <p class="mono-kicker">SERVICE &amp; CONTACT</p>
-          <p class="service-text"><strong>Senior Program Committee</strong><br>AAAI</p>
-          <p class="service-text"><strong>Reviewer</strong><br>ICML, NeurIPS, ICLR, COLM, IJCAI, ACM MM, ICASSP, Interspeech, IEEE/ACM TASLP, IEEE SPL.</p>
-          <p class="service-text"><strong>Email</strong><br><a class="inline-email" href="mailto:dcyang@se.cuhk.edu.hk">dcyang@se.cuhk.edu.hk ↗</a></p>
-        </div>
+      <div class="cv-col">
+        <h3>Honors &amp; Service</h3>
+        <dl class="cv-ledger">
+          <div><dt>2026</dt><dd><strong>ACL Best Paper Nominee</strong><span>UniSRM · Main Conference</span></dd></div>
+          <div><dt>2025</dt><dd><strong>ICLR Notable &amp; NeurIPS Top Reviewer</strong><span>Peer review recognition</span></dd></div>
+          <div><dt>2024</dt><dd><strong>IEEE SPS Young Author Best Paper</strong><span>DiffSound · IEEE/ACM TASLP</span></dd></div>
+          <div><dt>2024</dt><dd><strong>ISCA Best Student Paper Award</strong><span>SimpleSpeech · Interspeech</span></dd></div>
+          <div><dt>2021</dt><dd><strong>DCASE Challenge Task 5 · 1st Place</strong><span>Few-shot bioacoustic detection</span></dd></div>
+        </dl>
+        <p class="service-note"><strong>Service:</strong> Senior PC (AAAI); Reviewer for ICML, NeurIPS, ICLR, COLM, IJCAI, ACM MM, ICASSP, Interspeech, IEEE/ACM TASLP, IEEE SPL.</p>
       </div>
     </div>
   </section>
@@ -286,8 +302,7 @@
 
 <footer class="site-footer container">
   <span>© 2026 Dongchao Yang</span>
-  <span>Represent · Unify · Reconstruct · Interact</span>
-  <a href="#main">Back to top ↑</a>
+  <a href="mailto:dcyang@se.cuhk.edu.hk">dcyang@se.cuhk.edu.hk</a>
 </footer>
 
 </body>
