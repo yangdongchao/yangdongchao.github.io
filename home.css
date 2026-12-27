@@ -64,4 +64,3 @@ details img,details audio{display:block;margin-top:12px;width:min(100%,540px)}
 }
 .trajectory h3{font:600 17px/1.45 var(--sans);letter-spacing:-.015em;color:var(--ink);margin:0 0 9px}
 .trajectory p+h3{margin-top:30px}
-.trajectory .related{font-size:14px;color:var(--muted)}
