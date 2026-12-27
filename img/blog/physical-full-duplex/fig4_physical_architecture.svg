@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400">
+  <rect width="960" height="400" fill="#ffffff"/>
+  <text x="28" y="34" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="600" fill="#1a202c">Physical AI: Native Omni Reasoning × Real-Time Full-Duplex</text>
+  <text x="28" y="56" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" fill="#64748b">Decoupling perception, gating, slow deliberation, and fast actuation across five temporal clocks</text>
+
+  <!-- Left Column: Continuous Physical Input -->
+  <rect x="28" y="84" width="186" height="284" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="44" y="108" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="600" fill="#475569">OPEN PHYSICAL FIELD</text>
+  <rect x="44" y="122" width="154" height="48" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="56" y="143" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#1e293b">Spatial Audio</text>
+  <text x="56" y="160" font-family="Inter, sans-serif" font-size="10.5" fill="#64748b">Speech + DOA + Contact</text>
+
+  <rect x="44" y="182" width="154" height="48" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="56" y="203" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#1e293b">Egocentric Vision</text>
+  <text x="56" y="220" font-family="Inter, sans-serif" font-size="10.5" fill="#64748b">Gaze, lips, 3D scene</text>
+
+  <rect x="44" y="242" width="154" height="48" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="56" y="263" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#1e293b">Tactile &amp; Proprio.</text>
+  <text x="56" y="280" font-family="Inter, sans-serif" font-size="10.5" fill="#64748b">0–50 Hz force, joints</text>
+
+  <rect x="44" y="302" width="154" height="50" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="56" y="323" font-family="Inter, sans-serif" font-size="11.5" font-weight="600" fill="#1e40af">Selective Grounding</text>
+  <text x="56" y="340" font-family="Inter, sans-serif" font-size="10.5" fill="#3b82f6">Who is addressing me?</text>
+
+  <!-- Arrow Input -> Core -->
+  <line x1="218" y1="226" x2="246" y2="226" stroke="#64748b" stroke-width="1.8"/>
+  <polygon points="246,221 255,226 246,231" fill="#64748b"/>
+
+  <!-- Middle Column: Multi-Rate Core -->
+  <rect x="260" y="84" width="424" height="284" rx="12" fill="#fafafa" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="280" y="108" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="600" fill="#475569">ASYNCHRONOUS MULTI-RATE COGNITIVE CORE</text>
+
+  <!-- Tier A: Persistent Memory -->
+  <rect x="280" y="122" width="384" height="58" rx="8" fill="#f5f3ff" stroke="#a78bfa"/>
+  <text x="294" y="144" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="600" fill="#6d28d9">MINUTES → HOURS · PERSISTENT WORLD MEMORY</text>
+  <text x="294" y="164" font-family="Inter, sans-serif" font-size="12" fill="#4c1d95">Event trees (StreamForest / EgoMemo) + retrievable KV (ReKV)</text>
+
+  <!-- Tier B: Slow Deliberation + Adaptive Gate -->
+  <rect x="280" y="192" width="384" height="72" rx="8" fill="#eef2ff" stroke="#818cf8"/>
+  <text x="294" y="214" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="600" fill="#4338ca">0.2–5 s · NATIVE OMNI SYSTEM 2 (ASTRA-CLASS) + GATE</text>
+  <text x="294" y="234" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#1e1b4b">Decide: stay silent · direct reflex · or allocate slow reasoning</text>
+  <text x="294" y="252" font-family="Inter, sans-serif" font-size="11" fill="#4338ca">4D world model, planning, tools · woken by physical surprise</text>
+
+  <!-- Tier C: Fast Reflex Bus -->
+  <rect x="280" y="276" width="384" height="76" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="294" y="298" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="600" fill="#c2410c">5–80 ms · FULL-DUPLEX / SYSTEM 1 REFLEX &amp; PREEMPTION</text>
+  <text x="294" y="318" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#7c2d12">Streaming speech · gaze / backchannel · action preemption</text>
+  <text x="294" y="337" font-family="Inter, sans-serif" font-size="11" fill="#9a3412">Barge-in triggers safe stop &amp; smooth RTC trajectory blending</text>
+
+  <!-- Arrow Core -> Outputs -->
+  <line x1="688" y1="226" x2="716" y2="226" stroke="#ea580c" stroke-width="1.8"/>
+  <polygon points="716,221 725,226 716,231" fill="#ea580c"/>
+
+  <!-- Right Column: Multi-Rate Outputs -->
+  <rect x="730" y="84" width="202" height="284" rx="12" fill="#ecfdf5" stroke="#34d399" stroke-width="1.5"/>
+  <text x="746" y="108" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="600" fill="#047857">MULTI-ACTUATOR OUTPUT</text>
+
+  <rect x="746" y="128" width="170" height="62" rx="8" fill="#ffffff" stroke="#6ee7b7"/>
+  <text x="758" y="150" font-family="Inter, sans-serif" font-size="12.5" font-weight="600" fill="#064e3b">Spoken Dialogue</text>
+  <text x="758" y="167" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#059669">12.5–50 Hz</text>
+  <text x="758" y="182" font-family="Inter, sans-serif" font-size="10.5" fill="#475569">Proactive &amp; interruptible</text>
+
+  <rect x="746" y="204" width="170" height="62" rx="8" fill="#ffffff" stroke="#6ee7b7"/>
+  <text x="758" y="226" font-family="Inter, sans-serif" font-size="12.5" font-weight="600" fill="#064e3b">Gaze &amp; Non-Verbal</text>
+  <text x="758" y="243" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#059669">5–30 Hz</text>
+  <text x="758" y="258" font-family="Inter, sans-serif" font-size="10.5" fill="#475569">Head turn, nod, AR cues</text>
+
+  <rect x="746" y="280" width="170" height="72" rx="8" fill="#ffffff" stroke="#6ee7b7"/>
+  <text x="758" y="302" font-family="Inter, sans-serif" font-size="12.5" font-weight="600" fill="#064e3b">Physical Actuation</text>
+  <text x="758" y="319" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#059669">50–200 Hz</text>
+  <text x="758" y="335" font-family="Inter, sans-serif" font-size="10.5" fill="#475569">Whole-body / arm control</text>
+</svg>

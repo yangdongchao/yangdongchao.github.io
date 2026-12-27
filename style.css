@@ -521,6 +521,10 @@ nav a[aria-current="page"] {
   font-size: 14px;
   color: var(--ink-2);
 }
+.writing-list {
+  display: grid;
+  gap: 8px;
+}
 .writing-bar a:hover strong { color: var(--accent); }
 .writing-bar strong { color: var(--ink); }
 

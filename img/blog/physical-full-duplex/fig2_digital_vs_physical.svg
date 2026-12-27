@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440">
+  <rect width="960" height="440" fill="#ffffff"/>
+  <text x="28" y="34" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="600" fill="#1a202c">Five Greenhouse Assumptions That Break Outside the Screen</text>
+  <text x="28" y="56" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" fill="#64748b">Why transplanting a digital full-duplex agent into glasses or robots fails structurally</text>
+
+  <!-- Column headers -->
+  <rect x="28" y="76" width="160" height="32" rx="6" fill="#f1f5f9"/>
+  <text x="42" y="96" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="600" fill="#475569">DIMENSION</text>
+
+  <rect x="198" y="76" width="356" height="32" rx="6" fill="#eef2ff"/>
+  <text x="212" y="96" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="600" fill="#4338ca">DIGITAL SCREEN (e.g. Skydive)</text>
+
+  <rect x="564" y="76" width="368" height="32" rx="6" fill="#fff7ed"/>
+  <text x="578" y="96" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="600" fill="#c2410c">PHYSICAL WORLD (Glasses / Robot)</text>
+
+  <!-- Row 1 -->
+  <rect x="28" y="118" width="160" height="54" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="42" y="142" font-family="Inter, sans-serif" font-size="12.5" font-weight="600" fill="#1e293b">1. Acoustic Field</text>
+  <text x="42" y="160" font-family="Inter, sans-serif" font-size="11" fill="#64748b">Who is talking to me?</text>
+
+  <rect x="198" y="118" width="356" height="54" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="212" y="141" font-family="Inter, sans-serif" font-size="12" fill="#334155">Single near-field speaker, clean mic feed</text>
+  <text x="212" y="159" font-family="Inter, sans-serif" font-size="11.5" fill="#64748b">Every detected utterance is addressed to the agent</text>
+
+  <rect x="564" y="118" width="368" height="54" rx="8" fill="#fffaf5" stroke="#fed7aa"/>
+  <text x="578" y="141" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#7c2d12">Multi-speaker 3D field + ego-noise + contact audio</text>
+  <text x="578" y="159" font-family="Inter, sans-serif" font-size="11.5" fill="#9a3412">Must fuse gaze/lips/DOA; sound is also physical sensing</text>
+
+  <!-- Row 2 -->
+  <rect x="28" y="180" width="160" height="54" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="42" y="204" font-family="Inter, sans-serif" font-size="12.5" font-weight="600" fill="#1e293b">2. Action &amp; Barge-in</text>
+  <text x="42" y="222" font-family="Inter, sans-serif" font-size="11" fill="#64748b">Cost of interruption</text>
+
+  <rect x="198" y="180" width="356" height="54" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="212" y="203" font-family="Inter, sans-serif" font-size="12" fill="#334155">Discrete clicks / speech; instant stop, Ctrl+Z</text>
+  <text x="212" y="221" font-family="Inter, sans-serif" font-size="11.5" fill="#64748b">Barge-in = flush audio buffer; zero physical inertia</text>
+
+  <rect x="564" y="180" width="368" height="54" rx="8" fill="#fffaf5" stroke="#fed7aa"/>
+  <text x="578" y="203" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#7c2d12">Continuous 50–200 Hz actuation; irreversible physics</text>
+  <text x="578" y="221" font-family="Inter, sans-serif" font-size="11.5" fill="#9a3412">Barge-in = safe trajectory preemption &amp; recovery</text>
+
+  <!-- Row 3 -->
+  <rect x="28" y="242" width="160" height="54" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="42" y="266" font-family="Inter, sans-serif" font-size="12.5" font-weight="600" fill="#1e293b">3. Initiative</text>
+  <text x="42" y="284" font-family="Inter, sans-serif" font-size="11" fill="#64748b">When to stay silent</text>
+
+  <rect x="198" y="242" width="356" height="54" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="212" y="265" font-family="Inter, sans-serif" font-size="12" fill="#334155">User-initiated call; user starts the session</text>
+  <text x="212" y="283" font-family="Inter, sans-serif" font-size="11.5" fill="#64748b">Core question: how fast and well to reply</text>
+
+  <rect x="564" y="242" width="368" height="54" rx="8" fill="#fffaf5" stroke="#fed7aa"/>
+  <text x="578" y="265" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#7c2d12">Always-on, world-initiated &amp; event-driven</text>
+  <text x="578" y="283" font-family="Inter, sans-serif" font-size="11.5" fill="#9a3412">Silent 90% of the time; knowing when NOT to speak</text>
+
+  <!-- Row 4 -->
+  <rect x="28" y="304" width="160" height="54" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="42" y="328" font-family="Inter, sans-serif" font-size="12.5" font-weight="600" fill="#1e293b">4. Compute Budget</text>
+  <text x="42" y="346" font-family="Inter, sans-serif" font-size="11" fill="#64748b">Reflex vs. thought</text>
+
+  <rect x="198" y="304" width="356" height="54" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="212" y="327" font-family="Inter, sans-serif" font-size="12" fill="#334155">Cloud GPU, single-speed token generation</text>
+  <text x="212" y="345" font-family="Inter, sans-serif" font-size="11.5" fill="#64748b">Latency vs. intelligence managed inside one turn</text>
+
+  <rect x="564" y="304" width="368" height="54" rx="8" fill="#fffaf5" stroke="#fed7aa"/>
+  <text x="578" y="327" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#7c2d12">Adaptive fast reflex + slow asynchronous reasoning</text>
+  <text x="578" y="345" font-family="Inter, sans-serif" font-size="11.5" fill="#9a3412">Edge compute; reflexes cannot stall while thinking</text>
+
+  <!-- Row 5 -->
+  <rect x="28" y="366" width="160" height="54" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="42" y="390" font-family="Inter, sans-serif" font-size="12.5" font-weight="600" fill="#1e293b">5. State &amp; Memory</text>
+  <text x="42" y="408" font-family="Inter, sans-serif" font-size="11" fill="#64748b">Horizon of context</text>
+
+  <rect x="198" y="366" width="356" height="54" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="212" y="389" font-family="Inter, sans-serif" font-size="12" fill="#334155">Minutes of chat history; sliding window suffices</text>
+  <text x="212" y="407" font-family="Inter, sans-serif" font-size="11.5" fill="#64748b">Screen shows full current UI state every frame</text>
+
+  <rect x="564" y="366" width="368" height="54" rx="8" fill="#fffaf5" stroke="#fed7aa"/>
+  <text x="578" y="389" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#7c2d12">Hours-long 3D object &amp; event memory under fixed RAM</text>
+  <text x="578" y="407" font-family="Inter, sans-serif" font-size="11.5" fill="#9a3412">Partial observability; KV cache explodes without trees</text>
+</svg>

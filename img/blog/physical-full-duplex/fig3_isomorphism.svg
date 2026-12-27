@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" width="960" height="390">
+  <rect width="960" height="390" fill="#ffffff"/>
+  <text x="28" y="34" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="600" fill="#1a202c">The Hidden Isomorphism: Omni Full-Duplex and Dual-System VLA</text>
+  <text x="28" y="56" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" fill="#64748b">Two communities independently invented the same asynchronous dual-speed architecture — yet rarely talk to each other</text>
+
+  <!-- Left panel: Omni Speech/Multimodal -->
+  <rect x="28" y="80" width="390" height="224" rx="12" fill="#eef2ff" stroke="#818cf8" stroke-width="1.5"/>
+  <text x="48" y="106" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="600" fill="#4338ca">OMNI FULL-DUPLEX COMMUNITY</text>
+  <text x="48" y="124" font-family="Inter, sans-serif" font-size="11.5" fill="#4f46e5">GPT-6.3 Astra · Qwen-Omni · LongCat-Omni · Skydive-Neo</text>
+
+  <rect x="48" y="140" width="350" height="44" rx="8" fill="#ffffff" stroke="#a5b4fc"/>
+  <text x="64" y="160" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1e1b4b">Native Omni Backbone (Slow · Astra-class)</text>
+  <text x="64" y="176" font-family="Inter, sans-serif" font-size="11" fill="#4f46e5">Semantic reasoning, turn-taking, context tracking</text>
+
+  <rect x="48" y="196" width="350" height="44" rx="8" fill="#ffffff" stroke="#a5b4fc"/>
+  <text x="64" y="216" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1e1b4b">Real-Time Full-Duplex Layer (Fast · Skydive-class)</text>
+  <text x="64" y="232" font-family="Inter, sans-serif" font-size="11" fill="#4f46e5">Streaming acoustic tokens / flow waveform synthesis</text>
+
+  <rect x="48" y="252" width="350" height="36" rx="8" fill="#e0e7ff" stroke="#818cf8"/>
+  <text x="223" y="274" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#312e81">Async Prefill + Speculative Streaming</text>
+
+  <!-- Right panel: Embodied VLA -->
+  <rect x="542" y="80" width="390" height="224" rx="12" fill="#ecfdf5" stroke="#34d399" stroke-width="1.5"/>
+  <text x="562" y="106" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="600" fill="#047857">EMBODIED VLA COMMUNITY</text>
+  <text x="562" y="124" font-family="Inter, sans-serif" font-size="11.5" fill="#059669">Helix 02 · π0 / π0.5 RTC · GR00T N1 · Gemini Robotics</text>
+
+  <rect x="562" y="140" width="350" height="44" rx="8" fill="#ffffff" stroke="#6ee7b7"/>
+  <text x="578" y="160" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#064e3b">System 2 VLM Backbone (Slow · 1–7 Hz)</text>
+  <text x="578" y="176" font-family="Inter, sans-serif" font-size="11" fill="#047857">Scene grounding, instruction parsing, task planning</text>
+
+  <rect x="562" y="196" width="350" height="44" rx="8" fill="#ffffff" stroke="#6ee7b7"/>
+  <text x="578" y="216" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#064e3b">System 1 Action Expert (Fast · 50–200 Hz)</text>
+  <text x="578" y="232" font-family="Inter, sans-serif" font-size="11" fill="#047857">Diffusion / flow-matching continuous motor control</text>
+
+  <rect x="562" y="252" width="350" height="36" rx="8" fill="#d1fae5" stroke="#34d399"/>
+  <text x="737" y="274" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#065f46">Real-Time Chunking (RTC) + Prefix Inpainting</text>
+
+  <!-- Center isomorphism connectors -->
+  <line x1="424" y1="162" x2="536" y2="162" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <text x="480" y="156" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#475569">SEMANTICS</text>
+
+  <line x1="424" y1="218" x2="536" y2="218" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <text x="480" y="212" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#475569">HIGH-FREQ</text>
+
+  <line x1="424" y1="270" x2="536" y2="270" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <text x="480" y="264" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#475569">ASYNC SYNC</text>
+
+  <!-- Bottom Convergence Box -->
+  <path d="M 223 304 L 223 324 L 315 324" fill="none" stroke="#ea580c" stroke-width="1.6"/>
+  <path d="M 737 304 L 737 324 L 645 324" fill="none" stroke="#ea580c" stroke-width="1.6"/>
+  <rect x="260" y="318" width="440" height="54" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+  <text x="480" y="340" text-anchor="middle" font-family="Inter, sans-serif" font-size="13.5" font-weight="600" fill="#7c2d12">Early Convergence: Listen + Look + Speak + Physically Act</text>
+  <text x="480" y="359" text-anchor="middle" font-family="Inter, sans-serif" font-size="11.5" fill="#9a3412">ELLSA (SA-MoE) · Skydive Duo (CrossLink → π0.5) · AeroDive · MIRA</text>
+</svg>
